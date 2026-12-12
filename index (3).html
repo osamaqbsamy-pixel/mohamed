@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4ede2">
+<title>Anchor – Personal Safety &amp; Wellness (Demo)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript>This demo needs JavaScript enabled to work.</noscript>
+<div id="app">
+
+  <div class="topbar">
+    <div class="brand"><div class="logo">⚓</div> Anchor</div>
+    <span class="demo-pill">DEMO ONLY</span>
+  </div>
+
+  <!-- HOME -->
+  <section id="view-home" class="view"></section>
+  <!-- STATUS -->
+  <section id="view-status" class="view"></section>
+  <!-- MEDS -->
+  <section id="view-meds" class="view"></section>
+  <!-- LOCATION -->
+  <section id="view-location" class="view"></section>
+  <!-- SOS -->
+  <section id="view-sos" class="view"></section>
+</div>
+
+<nav aria-label="Main navigation">
+  <div class="bar">
+    <button data-go="home"><span class="ni">🏠</span>Home<span class="dot"></span></button>
+    <button data-go="status"><span class="ni">😊</span>Status<span class="dot"></span></button>
+    <button data-go="meds"><span class="ni">💊</span>Meds<span class="dot"></span></button>
+    <button data-go="location"><span class="ni">📍</span>Location<span class="dot"></span></button>
+    <button data-go="sos" class="sosnav"><span class="ni">🆘</span>SOS<span class="dot"></span></button>
+  </div>
+</nav>
+
+<!-- SOS countdown modal -->
+<div class="overlay" id="sosModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="sosTitle">
+    <h2 id="sosTitle" style="color:var(--danger)">Demo SOS</h2>
+    <p class="sub" style="margin:0">Sending a <b>simulated</b> alert in…</p>
+    <div class="count" id="sosCount">5</div>
+    <button class="btn full" id="sosCancel" style="margin-bottom:8px">Cancel</button>
+    <p class="muted">Nothing is really sent. This is a practice run.</p>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
